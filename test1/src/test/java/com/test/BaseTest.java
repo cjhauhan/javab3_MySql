@@ -24,11 +24,11 @@ public class BaseTest {
 		try {
 		Class.forName("com.mysql.cj.jdbc.Driver");
 		System.out.println("driver loaded");
-		connection=DriverManager.getConnection("jdbc:mysql://localhost:3306/world","root","root") ;
+		connection=DriverManager.getConnection("jdbc:mysql://localhost:3306/galgotia","root","Chauhan@6386") ;
 		System.out.println("connection made");
 		Statement stmt=connection.createStatement();
 		System.out.println("statement created");
-		ResultSet rs=stmt.executeQuery("select * from users");
+		ResultSet rs=stmt.executeQuery("select * from user");
 		System.out.println("data loaded");
 		rs.next();
 		userName=rs.getString(1);
