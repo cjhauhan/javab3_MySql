@@ -31,13 +31,13 @@ import org.testng.annotations.Test;
 
 public class LoginTest extends BaseTest {
 
-	@Test(description = "Verify standard user")
-	public void testStandardUserLogin() throws Exception {
+	@Test(dataProvider = "testData")
+	public void testStandardUserLogin(String username, String password) throws Exception {
 		// Create an instance of the page class
 
 		try {
 			// Perform actions using page methods
-			loginPage.enterUsername(userName);  // userName comming from super class via inheritance
+			loginPage.enterUsername(username);  // userName comming from super class via inheritance
 			loginPage.enterPassword(password); // similarly password
 			loginPage.clickLogin();
 			homePage.verifyHomePage("Products");

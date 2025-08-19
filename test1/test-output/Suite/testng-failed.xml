@@ -9,7 +9,6 @@
     <classes>
       <class name="com.test.LoginTest">
         <methods>
-          <include name="testLoginProblemUser"/>
           <include name="tearDown"/>
           <include name="setUpEnv"/>
           <include name="testStandardUserLogin"/>
@@ -17,15 +16,4 @@
       </class> <!-- com.test.LoginTest -->
     </classes>
   </test> <!-- TestLogin(failed) -->
-  <test thread-count="5" name="TestHome(failed)">
-    <classes>
-      <class name="com.test.HomePageTest">
-        <methods>
-          <include name="testSortFunction"/>
-          <include name="tearDown"/>
-          <include name="setUpEnv"/>
-        </methods>
-      </class> <!-- com.test.HomePageTest -->
-    </classes>
-  </test> <!-- TestHome(failed) -->
 </suite> <!-- Failed suite [Suite] -->

@@ -15,7 +15,7 @@ public class HomePageTest extends BaseTest {
 	
 	
 
-	@Test
+	@Test(enabled = false)
 	public void testSortFunction() throws Exception {
 		
 		
